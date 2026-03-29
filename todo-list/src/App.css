@@ -1,0 +1,11 @@
+.app-container { max-width: 400px; margin: 2rem auto; font-family: sans-serif; }
+
+.todo-item { display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #eee; }
+
+.todo-item.completed span { text-decoration: line-through; color: gray; }
+
+.filter-group { margin: 1rem 0; display: flex; gap: 5px; justify-content: center; }
+
+.active { background: #007bff; color: white; border: none; }
+
+.empty { color: #888; text-align: center; margin-top: 20px; }
